@@ -55,8 +55,8 @@ function generarNumeroSecreto() {
 }
 
 function condicionesIniciales(){
-    asignarTextoElemento('h1','juego del número secreto!');
-    asignarTextoElemento('p',`Indica el número del 1 al ${numeroMaximo}`);
+    asignarTextoElemento('h1','juego del número secreto');
+    asignarTextoElemento('p',`Indica un número del 1 al ${numeroMaximo}`);
     numeroSecreto = generarNumeroSecreto();
     intentos = 1;
     
@@ -75,4 +75,5 @@ function reiniciarJuego(){
     
     
 }
+
 condicionesIniciales();  
